@@ -18,7 +18,7 @@ export default defineConfig([
     extends: ["js/recommended"],
     rules: {
       "no-unused-vars": "warn",
-      "no-console": "warn",
+      "no-console": "off",
       "eqeqeq": ["error", "always"],
       "semi": ["error", "always"],
     },
