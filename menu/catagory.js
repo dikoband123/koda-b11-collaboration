@@ -24,6 +24,6 @@ function categoryMenu() {
   console.log("7. Happy Meal");
   console.log("8. McCafe");
   console.log("9. Camilan");
-  console.log("0. Kembali");
+  console.log("0. Kembali")
   console.log();
 }
