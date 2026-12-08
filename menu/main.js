@@ -39,7 +39,7 @@ const menuSelection = async (showMenu, data) => {
       .trim()
       .toLowerCase();
 
-    if (answer == "keluar") {
+    if (answer === "keluar") {
       open = false;
     } else if (answer === "next" || answer === ">") {
       if (stp < data.item.length) {
